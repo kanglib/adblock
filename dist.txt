@@ -35066,7 +35066,7 @@ maharashtratimes.com##.news-app
 mahitiplus.com,recruitmentaim.in##+js(adjust-setInterval, timer, *, 0.001)
 mahjong.co.uk##.adBlocked
 mahjong.co.uk##div[data-type="yad"]:style(visibility: hidden !important;)
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports62.xyz##.floating-telegram
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports63.xyz##.floating-telegram
 maidenhead-advertiser.co.uk###popuptest
 maidenhead-advertiser.co.uk,neoseeker.com##+js(no-setTimeout-if, .offsetHeight === 0)
 mail.com##+js(set-cookie, euconsent-bypass, 1)
@@ -41790,6 +41790,7 @@ otakotaku.com##body:style(padding-top: 70px !important;)
 otakufilmes.org###lite-single-sora-button:style(display: unset !important;)
 otakufilmes.org###lite-single-sora-wait:style(display: none !important;)
 otakufilmes.org##+js(adjust-setTimeout, Counter, *, 0.001)
+otakuma.net###otkm-anchor
 otakumix.doorblog.jp##iframe[src="http://otakumix.doorblog.jp/testrss.html"]
 otakumode.com##.guest-mail
 otakuusamagazine.com,ssrmovies.repair###text-12
