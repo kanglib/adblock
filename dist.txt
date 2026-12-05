@@ -11009,7 +11009,6 @@ berlingske.dk,tme.eu,infobip.com,hltv.org,plaion.com,gn-online.de,refinery29.com
 berlingske.dk,tme.eu,infobip.com,hltv.org,plaion.com,gn-online.de,refinery29.com##body:style(overflow: auto !important;)
 berlitz-istanbul.com###cp_popup_id_21984
 berlitz.com##div[class^="style__StickyAlertWrapper"]
-bern.com,phoenixreisen.com,heizungsfinder.de,handelskammer-hamburg.de,blog.fanfiktion.de,mvp.de,kplus-apotheken.de,kbv.de,mieterhilfeverein.de,autonotizen.de,tourismus-heidenheim.de,alltours-reisecenter.de,ihk.de,golf.de,pfisterer.ch,ausschreiben.de,viel-unterwegs.de,zeitgeist-online.de,kern-haus.de,diewebsitemacherei.de,effizienzhaus-online.de,daemmen-und-sanieren.de,maler-vergleich.com,kartonmodellbau.de,wvv.de##.ccm-root
 bernau-live.de,mobiledokan.co##.follow-us-post-section
 berrybase.de##div[id^="tsbadge"]:style(position: absolute!important; left: -3000px!important;)
 berryjam.co.kr##div[class*="slider-banner-"]
@@ -42760,6 +42759,7 @@ pedia.watcha.com#?#section[class^="css-"] section[class^="css-"] > [class^="css-
 peervideo.club##+js(set-local-storage-item, hide-airtime-blue-header, true)
 pegacifra.com.br##.banner-rodape-cifra
 pegast.ru##.top-notification
+pegnitz.de,bern.com,phoenixreisen.com,heizungsfinder.de,handelskammer-hamburg.de,blog.fanfiktion.de,mvp.de,kplus-apotheken.de,kbv.de,mieterhilfeverein.de,autonotizen.de,tourismus-heidenheim.de,alltours-reisecenter.de,ihk.de,golf.de,pfisterer.ch,ausschreiben.de,viel-unterwegs.de,zeitgeist-online.de,kern-haus.de,diewebsitemacherei.de,effizienzhaus-online.de,daemmen-und-sanieren.de,maler-vergleich.com,kartonmodellbau.de,wvv.de##.ccm-root
 pekao.com.pl###cookies-popup-container
 pekaofaktoring.pl###COOKIE
 pekarstas.com##div[class^="share-block"]
