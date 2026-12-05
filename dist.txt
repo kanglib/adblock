@@ -51990,6 +51990,7 @@ subaru.ua###__nuxt div.cookies
 subaruturkiyeforum.com###pencere
 subbota.ua##.textwidget > div#slidebox
 subbota.ua##aside.sidebar > div[id^="custom_html-"]
+subdl.com##li[data-pc="art-living-room"]
 subiekt123.pl##+js(set-cookie, cp_010922, emptyArr)
 subiektywnieofinansach.pl##.klub-info > .klub-swiper
 subiektywnieofinansach.pl,kruidvat.nl##body:style(overflow: auto !important;)
