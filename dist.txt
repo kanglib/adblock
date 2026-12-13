@@ -59831,6 +59831,7 @@ wionews.com##.article-registration-form
 wionews.com##.gh-post-page__share > button[style*="background-color:"]
 wionews.com##.zee-points-items
 wionews.com##body .subscribe-button-bottom
+wionews.com,zeebiz.com##.googleTrustedContainer-mid
 wionews.com,zeenews.india.com###readinappbtn
 wir-sind-bund.de,bbk.bund.de##.mfp-ready:style(display: none !important;)
 wir-sind-bund.de,bbk.bund.de##html:style(overflow: visible !important;)
@@ -61641,7 +61642,6 @@ zedge.net##.column.grid_12.leader
 zedge.net##.column.trailer.leader
 zeebiz.com##.cookieScreenOverlay
 zeebiz.com##.googlePreferred-mid
-zeebiz.com##.googleTrustedContainer-mid
 zeefiles.download##+js(adjust-setTimeout, tick, 1000, 0.02)
 zeekrlife.com##.zk-drawer-bottom
 zeelool.com###header > div.flex:not([id]):has(> button[aria-label="Download APP"])
@@ -61651,8 +61651,6 @@ zeelool.com##.quick-coupon-righticon-area
 zeelool.com##.tel-app
 zeelool.com##.v-modal:style(display: none !important;)
 zeenews-india-com.cdn.ampproject.org##.co-container#warning-message
-zeenews.com,zee24taas.com##div[class^="GoogleCTAnew-module"]
-zeenews.com,zee24taas.com,zeebiz.com,wionews.com,zeenews.india.com###cookiepolicy-wrap
 zeenews.india.com###googleCTA
 zeenews.india.com###livebtbox
 zeenews.india.com##.appdownloadbanner
@@ -61662,6 +61660,8 @@ zeenews.india.com##.ctadownloadbox
 zeenews.india.com##.field-item > p > a[href="https://zeenews.india.com/live-tv"]
 zeenews.india.com##.float-btn
 zeenews.india.com##body > #fb-root ~ #co-container.co-container
+zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##div[class^="GoogleCTAnew-module"]
+zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com,zeebiz.com,wionews.com,zeenews.india.com###cookiepolicy-wrap
 zeflix.online##.fplayer > div[style]:has(> a[href="https://vk.com/zetfliks"])
 zegarek.net##cookieconsent:style(display: none !important;)
 zegarek.net##html:style(overflow: auto !important;)
