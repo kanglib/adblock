@@ -5062,6 +5062,7 @@ $script,redirect-rule=noop.js,domain=aternos.org
 @@||consent.cookiebot.com/uc.js$domain=mojpetexpert.sk
 @@||consent.cookiebot.com/uc.js$domain=netkom.de
 @@||consent.cookiebot.com/uc.js$domain=nibelungen-wohnbau.de
+@@||consent.cookiebot.com/uc.js$domain=nius.de
 @@||consent.cookiebot.com/uc.js$domain=olympiapark.de
 @@||consent.cookiebot.com/uc.js$domain=otto.fi
 @@||consent.cookiebot.com/uc.js$domain=plaion.com
@@ -24584,7 +24585,7 @@ globalnews.ca##.ab-detect
 globalnews.ca##.c-googlePreferredSourceCta
 globalnews.ca##.c-inlineSignup
 globalnews.ca##.c-snackbar
-globalnews.ca#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+globalnews.ca#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 globalsecurity.org###content > div[align="center"]:has(> table form > input#email)
 globalsecurity.org###interContainer:style(display: none !important;)
 globalsecurity.org###interVeil:style(display: none !important;)
@@ -26017,6 +26018,7 @@ grow.google##.signup-bar
 growdiaries.com##.modal:has(img[src^="/images/signup_"]):style(display: none !important;)
 growdiaries.com##.popup_secure:has(a[href="/policy"])
 growdiaries.com##body:style(overflow: auto !important;)
+growfood.pro#@#.cookie-banner:not(body):not(html)
 grownandflown.com###wpforms-78278
 growney.de###bio_ep:style(display: none !important;)
 growney.de###bio_ep_bg:style(display: none !important;)
@@ -26235,6 +26237,7 @@ haaretz.co.il###__next > div:has(> span > a[href^="https://promotions.haaretz.co
 haaretz.co.il###__next > div[class*=" "] > div[class*=" "][data-test="bottomStrip"]
 haaretz.co.il###__next > div[class*=" "] > div[class*=" "][data-test="topStrip"]
 haaretz.co.il###__next > div[data-google-interstitial="false"]:not([class]):not([id]):has(section > a[href*="/promotions-page/"]):remove()
+haaretz.com##.fe-button-ruler
 haaretz.com##.footer-toolbar.float
 haaretz.com##.js-newsletter--alerts
 haaretz.com##.modal-wrapper--dark
@@ -40193,10 +40196,13 @@ nitroflare.com##p > a[href="https://t.me/nitroflarecom"]:upward(div[style*="back
 nitroflare.net,nitroflare.com###superbox-overlay
 nitroflare.net,nitroflare.com###superbox-wrapper
 nitrome.com###gdpr__container
+nius.de##.fixed.inset-0:style(display: none !important;)
 nius.de##.overflow-hidden:has(> form input[type="email"])
+nius.de##.px-promo-inset
 nius.de##div[class] > a[href*="apps"]
 nius.de##div[class]:has(> div[class] > img[alt="NIUS App"])
 nius.de##div[class^="mobile-campaign-overlay"]
+nius.de##html:style(overflow: auto !important;)
 niusnews.com##.divMPop
 niusnews.com##.fixed-footer-ad
 niusnews.com##div[class^="divLogin"]
@@ -60317,6 +60323,7 @@ www-news18-com.cdn.ampproject.org,news18.com##body .instlsapp_fxd:not(#style_imp
 www-nytimes-com.cdn.ampproject.org##.i-amphtml-subs-display[subscriptions-display^="grantReason != 'SUBSCRIBER' AND NOT data.hitPaywall"]
 www-oppo-com.translate.goog,oppomobile.com,oppo.com##div[class^="cp-cookie-tip"]
 www-turn--on-de.cdn.ampproject.org###amp-cookie-hint
+www.aladin.co.kr###w_t_event
 www.algumon.com##.deal-content .deal-2col:is(:has(div[style^="display: flex; justify-content: center;"] p[class^="fb-desc svelte-"]), :has(> div[style^="display:flex;"] > .adsbygoogle))
 www.auction.co.kr#$##allKillItemList > .item_list_wrap { width: 100% !important; }
 www.chosun.com##article.layout__article-main > .box--pad-bottom-lg
