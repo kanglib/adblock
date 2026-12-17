@@ -4095,6 +4095,8 @@ $script,redirect-rule=noop.js,domain=aternos.org
 925-1000.com###phpbb-aJHwDeoSqLhW
 925-1000.com##+js(abort-on-property-read, justDetectAdblock)
 943thepoint.com,best-kosmetik.de,ucanews.com,tweaktown.com,eatsmarter.de,clarins.ru##.newsletter-overlay
+94hiphop.com###right:has(> .widget_text > .textwidget > form[action="https://feedburner.google.com/fb/a/mailverify"])
+94hiphop.com##.opn-close:has(+ #right > .widget_text > .textwidget > form[action="https://feedburner.google.com/fb/a/mailverify"])
 973kkrc.com##section[id^="tsq_sailthru_newsletter"]
 999.md##[class^="ConsentBanner-module"]
 99app.com##.cookie-bar-background
@@ -4293,6 +4295,7 @@ $script,redirect-rule=noop.js,domain=aternos.org
 @@||api.service.cmp.usercentrics.eu^$xhr,domain=justetf.com
 @@||api.useinsider.com/sw.js$domain=gratis.com
 @@||api.useinsider.com^$domain=ing.com.tr
+@@||api.usercentrics.eu/*.json$domain=euroherz.de
 @@||api.usercentrics.eu/consent-templates/*$domain=wetter.com
 @@||api.usercentrics.eu/gvl/$domain=kabeleinsdoku.de|kabeleinsdoku.at
 @@||api.usercentrics.eu/gvl/*.json$domain=joyn.de
@@ -4363,6 +4366,7 @@ $script,redirect-rule=noop.js,domain=aternos.org
 @@||app.usercentrics.eu/browser-ui/*.js$domain=filialen.santander.de
 @@||app.usercentrics.eu/browser-ui/*.js$domain=sennheiser.com
 @@||app.usercentrics.eu/browser-ui/*.js$domain=webasto-comfort.com
+@@||app.usercentrics.eu/browser-ui/*.js^$domain=euroherz.de
 @@||app.usercentrics.eu/browser-ui/*/bundle_legacy.js$domain=highsnobiety.com
 @@||app.usercentrics.eu/browser-ui/latest/bundle.js$domain=studycheck.de
 @@||app.usercentrics.eu/browser-ui/latest/loader.js$domain=noice.com
@@ -11670,6 +11674,7 @@ bitrix24.ru##.bx-main-cookie-policy-sidebar
 bitrix24.ru##.helpdesk-notification-block
 bits.media##.article-page > div:has(> p > strong > a[href^="https://t.me/"])
 bits.media##.subscribe-form-news
+bitsight.com###block-bitsight-theme-subscribe
 bitso.com##+js(set-cookie, bitso_cc, 1)
 bitso.com##.jUXBqh
 bittorrent.com##.prodnews-container div[class^="col-"] > div.row:has(> div[class] > div[id="emailFormContainer"])
@@ -24200,6 +24205,7 @@ getkeepsafe.com##body .cookie-consent-banner-wrapper
 getmailbird.com###mb-footer-lawmsg
 getmailbird.com##.navbar-cookie
 getmailbird.com##.post-floating-banner
+getmatch.ru##div[class^="landing-cookie-banner-module"]
 getmerlin.in##.rounded-xl.text-card-foreground:has(h3.tracking-tight)
 getmidas.com##.cookie-contain
 getmodsapk.com##+js(adjust-setInterval, download, *, 0.02)
