@@ -24300,6 +24300,7 @@ ggsel.net##.progressier-install-banner
 ggsel.net##.raffle
 ggsel.net##a[class^="buttons_btn-wheel"]
 ggsel.net##a[target="_blank"][href^="https://gleam.io/"]
+ggsel.net##dialog[data-testid="cookie-banner-dialog"]
 ggsel.net,aksel.com.pl##div[aria-labelledby="cookie-banner-description"]
 ggsel.net,nhm.ac.uk,codingame.com,schwarzwaldradio.com,meincharivari.de,radioplayer.hitradion1.de,classicrock-radio.de,alpin.fm,radio-charivari.de,radioplayer.986charivari.de,salue.de,radioplayer.de,radiogong.com##div[class^="CookieBanner-"]
 ggulzam.zal.kr#$##inner-content-body.hided { max-height: fit-content !important; }
@@ -53752,7 +53753,7 @@ tenasia.co.kr##.article-view > div[style^="min-height:"]:has(> div[id^="dablewid
 tenbin.ai##.p-WorkspacePWAInstallBanner
 tenbizt.com##div[class*="-adsense-"]
 tenbizt.com#$##fv-ol-wrap { display: none !important; }
-tenbizt.com#$#body { overflow: initial !important; position: initial !important; top: initial !important; }
+tenbizt.com#$#body { overflow: initial !important; position: relative !important; top: initial !important; }
 tencentgamingbuddy.co###sgpb-popup-dialog-main-div-wrapper:style(display: none!important;)
 tencentgamingbuddy.co##.sgpb-popup-overlay:style(display: none!important;)
 tencentgamingbuddy.co##body.sgpb-overflow-hidden:style(overflow: visible!important;)
