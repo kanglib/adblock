@@ -6672,6 +6672,8 @@ aachener-zeitung.de##.abdunkler
 aachener-zeitung.de##.abdunkler + div.overlay
 aad.org##.ad-container
 aadvantageeshopping.com##.mn_adBlockWarning
+aagag.com##+js(trusted-prevent-xhr, pagead2.googlesyndication.com/pagead/js/adsbygoogle.js, join:;;length:8000-10000;;google)
+aagag.com##+js(trusted-prevent-xhr, ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js, join:;;length:8000-10000;;naver.com)
 aagag.com#$#.la { height: 75px !important; width: 75px !important; visibility: hidden !important; }
 aagag.com#@#ins.adsbygoogle[data-ad-slot]
 aagmaal.com##a[href="https://t.me/maalsite"] > img
@@ -15918,7 +15920,6 @@ covid19.nj.gov##.custom-signup-modal
 cowaymega.com###shopify-section-cookie-popup:style(display: none !important;)
 cowaymega.com##body:style(overflow: auto !important;)
 cowaymega.com#@#.cookie-popup:not(body):not(html)
-coyhomes.com,moorweghof.de,interdiscount.ch,thewest.com.au,icehousemidtown.com,boldgrid.com,yankeecandle.de##div[aria-label^="Cookie"]
 coywolf.com##.preferred
 cozatydzien.tvn.pl,dziendobry.tvn.pl,tvn24.pl##iframe.__ipPerunElement
 cozycozy.com##joli-phone-smartbanner
@@ -16868,7 +16869,6 @@ ddlvalley.me##.pb > h2:has(> a[rel="bookmark"][href^="https://www.ddlvalley.me/g
 ddlvalley.me##.pb > h2:has(> a[rel="bookmark"][href^="https://www.ddlvalley.me/get-more"]) + div.post
 ddnavi.com##.biblio2023
 ddos-guard.net##.blog-detail__telegram
-ddos-guard.net,eset.pl,easyuse.pl,gockowiak.pl,apmg-international.com,pzfd.pl,publicdomainreview.org,tohurt.pl,mego.travel,vgf-ffm.de,picsman.ai,poets.org,spain.info,wbtaxi.com.by,ford.ua,batel.ru,abstimmung21-mitmachen.de,stadtkirche-selb.de,mateco.*,trainerakademie-koeln.de,thqnordic.com,dotlan.net,awa7.de,gartentraum.de,gorzdrav.org,rkf.online##.cookie-modal
 ddownload.com##+js(adjust-setInterval, timer, *, 0.001)
 ddwloclawek.pl##.hey-outer.hejhej
 ddxfitness.ru##.blog__detail-banner
@@ -20623,6 +20623,7 @@ euroauto.ru##.banner-card
 euroavia.ru##main > div.card-weather:has(> div.container > div.row a[href="/subscribe"])
 eurobrick.co.uk###cookie_wrap
 eurobuch.de###consentBanner1
+euroclear.com,ddos-guard.net,eset.pl,easyuse.pl,gockowiak.pl,apmg-international.com,pzfd.pl,publicdomainreview.org,tohurt.pl,mego.travel,vgf-ffm.de,picsman.ai,poets.org,spain.info,wbtaxi.com.by,ford.ua,batel.ru,abstimmung21-mitmachen.de,stadtkirche-selb.de,mateco.*,trainerakademie-koeln.de,thqnordic.com,dotlan.net,awa7.de,gartentraum.de,gorzdrav.org,rkf.online##.cookie-modal
 eurodicas.com.br##.pum-overlay[data-popmake*="eud-newsletter"]:style(display: none!important;)
 eurodicas.com.br##html.pum-open-overlay:style(overflow: visible!important;)
 eurodict.com##.with-app-header:style(top: 0 !important;)
@@ -24495,6 +24496,7 @@ github.com##.repository-content [data-prompt="signup"]
 github.com##.signup-prompt
 github.com##button[data-testid="copilot-popover-button"]
 github.com##div[data-ccr-holiday-offer-card]
+github.com##div[data-testid="ccr-holiday-offer"]
 github.com##form[action="/settings/dismiss-notice/dashboard_promo_universe24_8"]
 gitlab.com###slpFreeTrialBanner
 gitlab.com###sticky-banner
@@ -25919,6 +25921,7 @@ grad.ua##.g_news
 grad.ua##div[id^="tg-"]
 gradinamax.com.ua,abekker.ru###GDPR-container
 grafana.com##.consent-footer
+graff.com##.b-consent-tracking
 grafixfather.com##.su-button-center > a:not([href*="anonymz.com"])
 grainger.com##.gcom__header-mobile
 grajteraz.pl#@##onetrust-consent-sdk
@@ -32063,6 +32066,7 @@ krasnodarmedia.su###soc_invites_block
 krasnodarmedia.su,rossiya-airlines.ru##.cookies-wrap
 krasnoeibeloe.ru###age_popup_container > div.popup_bottom_bl > div.popup_bottom_bl__text:contains(файлы cookie)
 krasnoyarskmedia.ru,magadanmedia.ru##.prima-pic-a.a-standart
+krauss-gmbh.com,coyhomes.com,moorweghof.de,interdiscount.ch,thewest.com.au,icehousemidtown.com,boldgrid.com,yankeecandle.de##div[aria-label^="Cookie"]
 krautreporter.de##.js-flash-messages-container
 kravira.by###content div.ask_a_question_wrapper
 kream.co.kr##+js(set-cookie, web_to_app_dismiss, true)
@@ -35844,6 +35848,7 @@ market.yandex.*##div[data-apiary-widget-name="@marketfront/LiveStreamPreviewPopu
 market.yandex.*##div[data-apiary-widget-name="@marketfront/RecomMediaAdv"]
 market.yandex.*##div[data-apiary-widget-name="@monetize/HeroBannersCarousel"]
 market.yandex.*##div[data-apiary-widget-name="@monetize/HeroCarousel"]
+market.yandex.*##div[data-apiary-widget-name="@monetize/HeroShowcaseLoader"]
 market.yandex.*##div[data-apiary-widget-name="@monetize/HorizontalIncut"]
 market.yandex.*##div[data-apiary-widget-name="@monetize/IncutConstructor"]
 market.yandex.*##div[data-apiary-widget-name="@monetize/MadvHeaderPromo"]:style(display: none !important;)
@@ -50382,6 +50387,8 @@ smartmed.pro##+js(set-local-storage-item, __smed-cookie-consent-accepted, 0)
 smartnator.com##+js(set-local-storage-item, announcement, 1)
 smartnews.com##.default-banner-interrupt
 smartnews.com##section:has(> picture:first-child + div:last-child > h1:first-child + div:last-child > div:only-child > a[class^="header_download_"])
+smartphonechecker.co.uk##div[data-compare-promos]
+smartphonechecker.co.uk,volga.auto,pnt.opole.pl,redwireless.ca,libris.kb.se,eurosender.com,prace.cz,privacyintact.com,finanzguru.de,driventic.com,znajda.org,krs-radar.pl,ceskatelevize.cz,softorino.com,oldversion.com,riot-optimizer.com,studiosus.com,getcarv.com,krakow.pl,wieliczka.eu,authgear.com,plantica.pl,bloodbornepc.wiki,transfr.me,learning.ua,anythingmcp.com,schweiker.pl,bazalt.pl,datawrapper.de,czernica.pl,vgwort.de,brasilnippou.com,medcom.com.pl,nothing.community,yourimageshare.com,app.socios.com,mking.pl,cointracker.com,cloro.dev,wasgehtapp.de,kuplio.pl,birdweather.com,frapol.com.pl,eceenerji.com.tr,brdmap.de,denebunu.com,mzyy94.com,eliveshop.de,tabstack.ai,myagd.pl,luxpoint.com.pl,denebunu.com,igs.net.tr,lulek.tv,wolverineworldwide.com,mindmarket.com,ipinfo.io,decormarket.pl,dekory24.pl,pysznekarmy.pl,booktime.pl,darwina.pl,carsystems.eu,ajtrade.pl,vivab2b.pl,ajsklep.pl,hurtowniamultistore.pl,giewontshop.com,lubieklocki.pl,naogrod.pl,elektrohome.pl,koszule-meskie.pl,visciolafashion.com,modaservis.pl,sklep.karolnienartowicz.com,slupskiemeble.pl,yokodesign.pl,ekobruk.pl,skleprzeznika.pl,seatpick.com,izapachy.pl,clinus.pl,voyah.ru,intracom.pl,1twente.nl,fimewc.com,yazio.com,futbalsfz.sk,bts.aero,online.gdu.com.tr,novotel.ba,iuc.edu.tr,comu.edu.tr,w3.sdu.edu.tr,belganewsagency.eu,kofteciyusuf.com,2te-zahnarztmeinung.de,elenianna.com,aspire.dev,formytesla.com,li.sten.to,sign.com,paulistacultural.com.br,wasdland.com,nemzetiarchivum.hu,wooting.io,erzeszow.pl,primepc.pl,steuer-beamte.de,kgm.ru,jetour-ru.com,foton-mbrus.ru,voyah.su,soueast.ru,toyota.ru,gac.ru,fastconvert.co,technologypresswirenetherlands.com,evolute.ru,prnewswire.com,roxybrowser.com,nucba.ac.jp,revenue.mt.gov,mcskincraft.com,makeforms.io,serfloor.com.tr,biletmio.com,lingscars.com,koi.ai,hackmd.io,multipolls.com,alinco.co.jp,niebieskizaulek.pl,nefisyemektarifleri.com,spark-die-klassische-band.de,bisiparis.com,toya.net.pl,mateobar.pl,whoisxmlapi.com,jagapizza.pl,tapasslupsk.com,ytlarge.com,financer.com.ua,trakt.tv,unipegaso.it,escortempire.*,videspratiba.lv,soleretriever.com,healf.com,gameship.io,xzone.pl,givesendgo.com,workstreams.ai,trae.ai,imusic.*,dobrydietetyk.pl,zeno.fm,ratujlaptopa.pl,chat.mistral.ai,subdomains.whoisxmlapi.com,derslig.com,bikeexchange.de,webtv.tv,cargiant.co.uk,r34.app,webtv.sk,rustdesk.com,praha.eu,bdm.pl,mobimatter.com,gl-inet.com,astrowarp.net,gamers-outlet.net,kinnisvara24.ee,costa-coffee.cz,sterbabike.cz,codesandbox.io,xzone.cz,dap.gov.hu,idomsoft.hu,uxpilot.ai,evaluar.com,home.s.id,skubacz.pl,restaumatic.com,any.run,rekinysukcesu.pl,nutrend.pl,app.any.run,financnihra.cz,kurczakiodeliasza.com,kontomaniak.pl,snowboard-online.pl,whitebit.com,nicelocal.com.de,ndsas.sk,trakt.tv,greptime.com,newsinslowfrench.com,happyscribe.com,saaq.gouv.qc.ca###cc-main
 smartpress.by###header.fixed .header-bottom:style(position: static !important;)
 smartpress.by##.art-content > div:has(> a.subscribe_btn)
 smartpress.by##.ex-rates
@@ -51639,6 +51646,7 @@ star.mbn.co.kr###newsViewArea div[style^="width:"]:not([originw])
 staradvertiser.com###ToSPPAlert
 staradvertiser.com##+js(abort-current-script, jQuery, covid19_modal)
 staradvertiser.com##.breaking-news-signup
+starballtv15.blogspot.com##.legal-card
 starckfilmes.*##.overlay-notification
 starckfilmestorrent.site###floating-box
 stardima.com##.close-floating
@@ -57348,6 +57356,7 @@ update.hyundai.com##.bg-black.py-10 ~ div[class*="z-[999"].fixed
 updatesmarugujarat.in###twist-blogger-sbox-v2
 updatestar.com##.downloadlist
 upday.com##+js(set-constant, _sp_.addEventListener, noopFunc)
+upday.com##section[aria-label="App"]
 updown.fun##+js(adjust-setInterval, downloadTime, *, 0.001)
 upflix.pl##.ad.banner:style(display: block!important; position: absolute!important; left: -3000px!important;)
 upgrad.com##.postcustom-section
@@ -58596,7 +58605,6 @@ volcanodiscovery.com###supportPopup
 volcanodiscovery.com,volcanoadventures.com###cookieChoiceInfo_general
 volg.ch,megaport.de###js-cookienotice
 volga.auto###CalltouchWidgetFrame
-volga.auto,pnt.opole.pl,redwireless.ca,libris.kb.se,eurosender.com,prace.cz,privacyintact.com,finanzguru.de,driventic.com,znajda.org,krs-radar.pl,ceskatelevize.cz,softorino.com,oldversion.com,riot-optimizer.com,studiosus.com,getcarv.com,krakow.pl,wieliczka.eu,authgear.com,plantica.pl,bloodbornepc.wiki,transfr.me,learning.ua,anythingmcp.com,schweiker.pl,bazalt.pl,datawrapper.de,czernica.pl,vgwort.de,brasilnippou.com,medcom.com.pl,nothing.community,yourimageshare.com,app.socios.com,mking.pl,cointracker.com,cloro.dev,wasgehtapp.de,kuplio.pl,birdweather.com,frapol.com.pl,eceenerji.com.tr,brdmap.de,denebunu.com,mzyy94.com,eliveshop.de,tabstack.ai,myagd.pl,luxpoint.com.pl,denebunu.com,igs.net.tr,lulek.tv,wolverineworldwide.com,mindmarket.com,ipinfo.io,decormarket.pl,dekory24.pl,pysznekarmy.pl,booktime.pl,darwina.pl,carsystems.eu,ajtrade.pl,vivab2b.pl,ajsklep.pl,hurtowniamultistore.pl,giewontshop.com,lubieklocki.pl,naogrod.pl,elektrohome.pl,koszule-meskie.pl,visciolafashion.com,modaservis.pl,sklep.karolnienartowicz.com,slupskiemeble.pl,yokodesign.pl,ekobruk.pl,skleprzeznika.pl,seatpick.com,izapachy.pl,clinus.pl,voyah.ru,intracom.pl,1twente.nl,fimewc.com,yazio.com,futbalsfz.sk,bts.aero,online.gdu.com.tr,novotel.ba,iuc.edu.tr,comu.edu.tr,w3.sdu.edu.tr,belganewsagency.eu,kofteciyusuf.com,2te-zahnarztmeinung.de,elenianna.com,aspire.dev,formytesla.com,li.sten.to,sign.com,paulistacultural.com.br,wasdland.com,nemzetiarchivum.hu,wooting.io,erzeszow.pl,primepc.pl,steuer-beamte.de,kgm.ru,jetour-ru.com,foton-mbrus.ru,voyah.su,soueast.ru,toyota.ru,gac.ru,fastconvert.co,technologypresswirenetherlands.com,evolute.ru,prnewswire.com,roxybrowser.com,nucba.ac.jp,revenue.mt.gov,mcskincraft.com,makeforms.io,serfloor.com.tr,biletmio.com,lingscars.com,koi.ai,hackmd.io,multipolls.com,alinco.co.jp,niebieskizaulek.pl,nefisyemektarifleri.com,spark-die-klassische-band.de,bisiparis.com,toya.net.pl,mateobar.pl,whoisxmlapi.com,jagapizza.pl,tapasslupsk.com,ytlarge.com,financer.com.ua,trakt.tv,unipegaso.it,escortempire.*,videspratiba.lv,soleretriever.com,healf.com,gameship.io,xzone.pl,givesendgo.com,workstreams.ai,trae.ai,imusic.*,dobrydietetyk.pl,zeno.fm,ratujlaptopa.pl,chat.mistral.ai,subdomains.whoisxmlapi.com,derslig.com,bikeexchange.de,webtv.tv,cargiant.co.uk,r34.app,webtv.sk,rustdesk.com,praha.eu,bdm.pl,mobimatter.com,gl-inet.com,astrowarp.net,gamers-outlet.net,kinnisvara24.ee,costa-coffee.cz,sterbabike.cz,codesandbox.io,xzone.cz,dap.gov.hu,idomsoft.hu,uxpilot.ai,evaluar.com,home.s.id,skubacz.pl,restaumatic.com,any.run,rekinysukcesu.pl,nutrend.pl,app.any.run,financnihra.cz,kurczakiodeliasza.com,kontomaniak.pl,snowboard-online.pl,whitebit.com,nicelocal.com.de,ndsas.sk,trakt.tv,greptime.com,newsinslowfrench.com,happyscribe.com,saaq.gouv.qc.ca###cc-main
 volia.com##div[class="agreeCookie.component__cookieWrapper"]
 volia.com##div[class="product.component__wrapperWithApp"]:style(margin-top: 0px!important;)
 volia.com##section[class="product.component__content"] div.banner
