@@ -21764,6 +21764,9 @@ finalokullari.com.tr###divCookieUyari
 finam.ru##.arni-button-container
 finam.ru##.subScribeModal
 finam.ru##.subScribeModalWrapper
+finance.biggo.com##.AskAIButton_wrapper__IzpbH
+finance.biggo.com##.Navbar_askAiButton__4JqsB
+finance.biggo.com##.SuggestedQuestions_list__iwTw9
 finance.eastmoney.com##div[id^="ad_context"]:has(> a[href^="javascript:"], > div[class^="ad"] > img)
 finance.mail.ru##div[data-qa="Overlay"] + div[role="tooltip"]
 finance.ozon.ru##.app > .wrapper > .wrapper:has(> .biscuits)
