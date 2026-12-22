@@ -1,0 +1,6 @@
+gall.dcinside.com##.gall_exposure, .r_recommend, .r_timebest, .rtbAlarmPopup
+m.dcinside.com##.view-btm-con
+
+@@||cookielaw.org^$domain=www.elsevier.support
+
+||www.reddit.com^$removeparam=tl
