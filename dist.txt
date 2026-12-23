@@ -7874,6 +7874,11 @@ alphacoders.com##.google-play
 alphacoders.com##.panel-blue.feature
 alphafold.ebi.ac.uk,europepmc.org###data-protection-banner
 alphaindustries.eu##.ato-main-cont
+alphasquare.co.kr##.portfolio-unfolded__promotion-wrapper
+alphasquare.co.kr##.promotion-banner
+alphasquare.co.kr##.soft-banner-layout
+alphasquare.co.kr##.warp-modal:has(.promotion-popup-modal)
+alphasquare.co.kr##body:style(overflow: auto !important;)
 alphatec-systeme.de##.popup_overlay
 alpi-software.com##div[class^="m-cookie-"]
 alpinabook.ru##.banner-header
@@ -20667,10 +20672,13 @@ euroki.org##.filter_share
 eurolub.com,klinikum-fichtelgebirge.de,minilu.de###dcCookieHelper--bg
 euromaidanpress.com###pa_banner_code
 euromaidanpress.com##.cs-meta-google-news
+euromaidanpress.com##.ep-xmas-note
+euromaidanpress.com##.ep-xpop
 euromaidanpress.com##.explore-further
 euromaidanpress.com##.hide-ads-banner
 euromaidanpress.com##.hide-ads-banner ~ div.overlay-bg
 euromaidanpress.com##.patreon-ads-banner
+euromaidanpress.com##aside[class^="ep-xgift"]
 euromaidanpress.com##div[class*="mc4wp_form_widget"]
 euromaster.de###lytic_askbox
 euromaster.de###lytic_layer
@@ -32114,6 +32122,7 @@ kredivepara.com###ffbp
 kredivepara.com###ffbp-bg
 kreiskrankenhaus-weisswasser.de,steuerberater-vos.de,mm-liebenswert.de,pflegestudio-vital.de,bestattung-hinz.de,niesky.de,prell-dl.de,krankenhaus-spremberg.de,obergurig.de,galabau-roeger.de,hoerakustik-landgraf.de,reifendienst-boehme.de,zeitpuls-personal.de,fotoklotz.de,vuelta-germany.com,aavb-armaturen.de,go-iso.de,derledhandlauf.de,mft-cunewalde.de,zittauer-gebirge.com,hornig-immobilien.de,fensterwerk-roesler.de,myartside.de,wobau-lauta.de###cccookie-area
 kreiszeitung.de##.id-SiteMain > div.id-g > div[class] > div.id-Container:has(> div.id-Container-content > div.id-LB > div[class^="id-LB"] > div[class^="id-Teaser"] > a[href^="https://itunes.apple.com/de/app/mediengruppe-kreiszeitung/"])
+krem.com##div.old-grid__cell > div.old-grid__module[data-analytics-name^="Story-"]:has(> div > div[data-tb-region])
 kremer-pigmente.com###cclayer
 kresy.pl##.hidewhennotclicked:style(display: block!important;)
 kresy.pl##.ls-popup [id^="layerslider_"]
@@ -32205,6 +32214,7 @@ kuchniasklep.pl##ks-cookie-popup
 kucoin.com##section[data-inspector="learn_detail_page-gem-slot-entry"]
 kudago.com###subscription-block
 kudan-kaikan-terrace.jp,yaesu.tokyo-midtown.com,imoulife.com,mg.co.uk##.header-cookie
+kudyletyt.com##.promo-scrim
 kudyznudy.cz##.sx-cinfo
 kudyznudy.cz##.sx-coinfo
 kudyznudy.cz##.sx-info-c-message
@@ -34380,6 +34390,8 @@ m.alibaba.com###corner-download-app-wrap
 m.alibaba.com###force-download-app-wrap
 m.allfootballapp.com###download-popup
 m.allfootballapp.com###headwrap
+m.alphasquare.co.kr###warp-content-Symbol\(AppDownloadPopup\)
+m.alphasquare.co.kr###warp-content-Symbol\(PromotionPopup\)
 m.apkpure.*##.aegon-warp
 m.apkpure.*##div[dt-eid="pwa_subscribe_button"]
 m.auction.co.kr##div[class^="box__layer-"][style]
@@ -57785,6 +57797,7 @@ valuewalk.com##.stagi-valuewalkpremium
 valuewalk.com##.vc_column form[data-options*="after_subscribe"]
 valuewalk.com##html[style*="overflow:"]:style(overflow: auto !important; margin-right: 0 !important;)
 valutaomregner.dk,fotografwdrodze.pl,observalgerie.com###exitpopup-modal
+valyuta.az##.altumcode-66pusher-widget
 valyuta.az,olke.az##.to-social
 valyuta.com###bannerParent
 vamos-schuhe.de##div[data-app] > div[class] > div:has(> div[class] > div[class] > section > aside[aria-label*="Newsletteranmeldung"])
@@ -60115,6 +60128,7 @@ withings.com##+js(set-cookie, cookieconsent_advertising, false)
 withings.com##+js(set-cookie, cookieconsent_social, false)
 withings.com##+js(set-cookie, cookieconsent_statistics, false)
 withings.com##+js(set-cookie, withings_cookieconsent_dismissed, 1)
+withmartian.com##.ui-cookie-consent-overlay
 withnews.jp##.l-sp-wrap > center > a[href*="?ref="]
 wittchen.com##div[class^="CookieAlert_"]
 witter-towbars.co.uk#@##cookie_bar
@@ -63201,6 +63215,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||azby.fmworld.net/usage/images/banner_enquete.jpg
 ||azby.fmworld.net^$removeparam=mc_pc
 ||azs.teboil.ru/local/templates/teboil/js/cookie.js
+||azureedge.net/livechatwidget/scripts/LiveChatBootstrapper.js
 ||azurefd.net/cdns/copilot_v3.min.js$script,domain=nus.edu.sg
 ||b-cafe.net/remodal/remodal.js
 ||b.adbox.lv/bxlib/js/loader.js$script,redirect=noop.js,domain=posti.mail.ee|inbox.lv
@@ -68066,6 +68081,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||push.ueep.com^
 ||push.webandname.com^$3p
 ||push.world^$3p
+||push.yayim.org^$3p
 ||push4site.com^$3p
 ||pushadvert.bid^
 ||pushalert.co^$3p
