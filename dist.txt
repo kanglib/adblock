@@ -21238,7 +21238,6 @@ fandomwire.com##.g1-newsletter-horizontal
 fandomwire.com,gizibu.com,phoneswiki.com,sciencepost.fr##.g1-popup-newsletter:style(display: none!important;)
 fandomwire.com,gizibu.com,phoneswiki.com,sciencepost.fr##html.g1-popup-visible:style(overflow: visible!important;)
 fanex.pl,tass.ru##div[class^="Cookies_container__"]
-fanfictionero.com,fic.fan,ficbook.net##.android-smart-banner
 fanfictionero.com,fic.fan,ficbook.net##.primary-box-with-button
 fangraphs.com###article-middle-long-view
 fangraphs.com###my_popup_background
@@ -27673,8 +27672,10 @@ hotokami.jp##.register-banner
 hotokami.jp##.spots div.block.max-w-\[100vw\]
 hotokami.jp##a[href^="https://features.hotokami.jp/app?utm_"]
 hotokami.jp##a[onclick*="app"]
+hotokami.jp##div.bottom-0[data-app-cta-sheet-target="sheet"]
 hotokami.jp##div[class^="app_banner_"]
 hotokami.jp##div[data-controller="spots-lists"] > .border-b-gray-200.border-solid[onclick^="gtag"]
+hotokami.jp,fanfictionero.com,fic.fan,ficbook.net##.android-smart-banner
 hotpepper.jp##+js(set-cookie-reload, HPGDEV230842_app-bottom-modal-closed, true)
 hotpepper.jp##.app-bottom-modal-container:style(display: none !important;)
 hotpepper.jp##.app-sticky-banner
@@ -65231,6 +65232,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||fc2.com/video/img/b/
 ||fc2.com/video/img/banner/
 ||fcp.codes^$domain=areanapoli.it
+||features.hotokami.jp/subscription/embed/app_cta/post.html
 ||fedpress.ru/themes/fp/js/jquery.fancybox.pack.js
 ||feductius.com^$3p
 ||feed-6009.coderformylife.info^
