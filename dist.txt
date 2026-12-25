@@ -27786,6 +27786,7 @@ hromadske.ua##.Mailing
 hromadske.ua##.c-subscribe-links
 hromadske.ua##body:style(overflow: visible !important;)
 hrs.de##.sw-cookie-layer
+hrti.hrt.hr,rshb.ru,turkusowawieza.pl,coder.com##+js(set-local-storage-item, cookie, true)
 hrw.org###block-donationfooterblock
 hrw.org###block-rollupnewslettersignup
 hrw.org###block-signupbarblock
@@ -35400,7 +35401,7 @@ maharashtratimes.com##.news-app
 mahitiplus.com,recruitmentaim.in##+js(adjust-setInterval, timer, *, 0.001)
 mahjong.co.uk##.adBlocked
 mahjong.co.uk##div[data-type="yad"]:style(visibility: hidden !important;)
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz,mahsunsports66.xyz##.floating-telegram
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz,mahsunsports67.xyz##.floating-telegram
 maidenhead-advertiser.co.uk###popuptest
 maidenhead-advertiser.co.uk,neoseeker.com##+js(no-setTimeout-if, .offsetHeight === 0)
 mail.com##+js(set-cookie, euconsent-bypass, 1)
@@ -47277,7 +47278,6 @@ rsf.org##.paragraph--type--newsletter
 rsf.org##.ranking-block.headroom--top
 rshb.ru###alert.bottom
 rshb.ru##.fixed.lg\:bottom-0
-rshb.ru,turkusowawieza.pl,coder.com##+js(set-local-storage-item, cookie, true)
 rskrf.ru##.buttons_bottom
 rskrf.ru##.page-text > p:has(> a[href="/subscr_edit.php"])
 rskrf.ru##.subscribeBlockFixed
