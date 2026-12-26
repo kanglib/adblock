@@ -9275,6 +9275,7 @@ askona.ru##.cookie-data-warning
 asksawal.com##.asksawal-join-option-box
 askubuntu.com,mathoverflow.net,serverfault.com,stackoverflow.com,stackexchange.com,stackapps.com,superuser.com###ch-popover
 askul.co.jp###itemRefineSearch-searchResultBody > div.js-searchWord > ul.o-grid_inner > li.o-grid_cell:has(> div[class$="sponsored"])
+asminternational.org##[aria-label="Open Mat-E chat"]
 asmonaco.com##div[data-nqis="nq-rgpd-bar"]
 asmr18.fans##.book18-post-list
 asmr18.fans##.home-h:has(> a:not([href^="https://asmr18.fans"]))
@@ -9758,10 +9759,15 @@ autoersatzteile.de##body:style(overflow: auto !important;)
 autoersatzteile.de##div[class^="overlay"]:style(display: none !important;)
 autoersatzteile.de#@#.cookies-popup:not(#style_important)
 autoevolution.com###notif_asker_div:style(display: none !important;)
+autoevolution.com##.gprefsrc
 autoevolution.com##.padcol2.mgtop_20
 autoevolution.com##article > div.mge_1:has(b + div > a[href^="https://news.google.com/publications/"])
 autoevolution.com##body:style(overflow: auto !important;)
 autoevolution.com##html:style(overflow: auto !important;)
+autoevolution.com,gazetadopovo.com.br,objectiv.tv,discovermagazine.com,unian.ua##a[href^="https://profile.google.com/"]
+autoevolution.com,techdergi.net,autoevolution.com,bianet.org##.swg-dialog:style(display: none !important;)
+autoevolution.com,techdergi.net,autoevolution.com,bianet.org##.swg-disable-scroll:style(overflow: auto !important;)
+autoevolution.com,techdergi.net,autoevolution.com,bianet.org##swg-popup-background:style(display: none !important;)
 autoexpress.co.uk###__ic-notice-container
 autoexpress.co.uk,evo.co.uk##.block-dennis-newsletter-popup
 autofinancebank.ru##.ui-cookies-warning
@@ -13334,6 +13340,7 @@ buttondown.email##.footer + div > div > form
 buttondown.email#@##subscribe-form
 butwhytho.net###elementor-popup-modal-209972
 butwhytho.net##div[id^="give_forms_widget-"]
+buxtehudemuseum.de,viz.berlin.de,tonhalle-orchester.ch,ukbonn.de###privacywire-wrapper
 buy.line.me##.app-appPromotionBanner
 buy.tinypass.com##.plus-banner[external-event-trackingvars*="Banner-"][external-event-trackingvars*="-sticky" i]
 buyagift.co.uk###start
@@ -15504,7 +15511,6 @@ compuzone.co.kr##ul[id*="_ad_"]
 compuzone.co.kr#$##searchArea .title_wrap { width: calc(100% - 50px) !important; }
 compuzone.co.kr#$##searchArea .viewType_L .product_list li .prd_info { width: 700px !important; }
 compuzone.co.kr#$#.wrap_list .standard { width: 100% !important; }
-coms.pl,libermedia.pl,supremaeco.com,drapproved.pl,nfz-lodz.pl,gniezno24.com,christikolexiko.academyofathens.gr##.tm-consent
 comscore.com###vid_modal:style(display: none!important;)
 comscore.com##.modal-backdrop:style(display: none!important;)
 comscore.com##body:style(overflow: visible!important; padding-right: 0!important;)
@@ -23884,7 +23890,6 @@ gazetadopovo.com.br##div[class*="newsletter-sidebar"]
 gazetadopovo.com.br##div[class^="newsOnSmartphone"]
 gazetadopovo.com.br##div[class^="style_button-sidebar-container"]
 gazetadopovo.com.br,greenpeace.de##.gp-cookie-banner
-gazetadopovo.com.br,objectiv.tv,discovermagazine.com,unian.ua##a[href^="https://profile.google.com/"]
 gazetapraca.pl###overlayJS
 gazetapraca.pl##body #agreeNoticeWrapper.open
 gazetapraca.pl##body #cookieInfoMsgWrapper.open
@@ -24222,6 +24227,7 @@ germanwatch.org##body[style^="overflow:"]:style(overflow: auto !important;)
 germany.travel##.consent:style(display: none !important;)
 germany.travel##html > body.consent-overlay:style(overflow: auto !important;)
 gerstaecker.de###slickModalNewsletterPopUp
+gesamtschule-buxtehude.de,coms.pl,libermedia.pl,supremaeco.com,drapproved.pl,nfz-lodz.pl,gniezno24.com,christikolexiko.academyofathens.gr##.tm-consent
 geschwindigkeit.*,meter.net,netmeter.co.uk,predkosc.pl,rychlost.sk,speedmeter.hu,testdebit.fr,testvelocidad.es,testvelocita.it,xn--zcka2bjc9dzp.jp###eu-cookies2
 gesund.de##.privacy-settings
 gesund24.at,wetter.at,wirkochen.at,oe24.at##.cookiesOverlay2Box:style(display: none!important;)
@@ -33143,6 +33149,7 @@ lepoint.fr##[data-gtm^="display:autopromo-"]
 lepoint.fr##a[href^="https://moncompte.lepoint.fr/campagne/newsletters"]
 lepoint.fr##body div#paywall-sticky
 lepoint.fr,lpnt.fr##.slotkam
+lequipe.fr###modal-root
 lequipe.fr##.didomi-regular-notice
 lequipe.fr##.stickyBanner
 lequipe.fr#@#.ad-slot
@@ -36929,6 +36936,9 @@ mesto.de##body.cookiebanner-active > *:not(.cookiebanner):style(filter: none !im
 mesto.de#@#.cookiebanner:not(body)
 meta-preisvergleich.de###cookiewarnung
 meta-ratings.kz,metaratings.by,metaratings.ru##div[class^="Subscribe-module-"][class$="__subscribe"]
+meta.ai###landing-features > div[data-slot="flexbox"] > div[data-slot] > div.contents:has(> button[data-testid="login-button"]) + div.contents > button[data-slot="popover-trigger"]
+meta.ai##.contents:has(+ div > button[data-testid="login-button"])
+meta.ai##div[data-slot="app-install-banner"]
 meta.com##div[data-surface="/footer"] > div > div:has(form[method="POST"])
 meta.ua##.telegram-ad
 metabo.com##nsd-cookie-banner
@@ -47498,6 +47508,7 @@ rutube.ru##.wdp-popup-overlay-module__overlay:style(display: none !important;)
 rutube.ru##.wdp-promo-modal-module__wdpPromoModalOverlay
 rutube.ru##body:style(overflow: auto !important;)
 rutube.ru##div[class^="footer"] > div#notifier:has(> div.message-container-module__messageItem span.message-module__description:contains(Блокировщик рекламы))
+rutube.ru##div[id="wdp-system-notifications-toaster"] > div > div[class*="__wdp_notification_"]:has(> div[role="alert"] > div > strong:contains(Блокировщик рекламы))
 rutube.ru##section[aria-label="информационный баннер"]
 rutube.ru,xn----7sbabh4cwadrb5e.xn--p1ai,digiturkplay.com,digiturkplay.com,dola.com,kopiyka.ua,maret.com.tr,brutalx.com,gebank.ru,pularys.com,onurmarket.com,frostopt.ru,famil.ru,sushistory.com,orthomol.life,babelnet.org,krka.biz,7news.com.au##div[class^="cookie-"]
 rutxt.ru##.telega-join
@@ -53407,9 +53418,6 @@ techcrunch.com##div[class*="-newsletter-signup-compact"]
 techcrunch.com,governing.com##.hbspt-form
 techcrunch.com,yahoo.com##.surveymonkey-popup
 techcult.ru##.facebook
-techdergi.net,autoevolution.com,bianet.org##.swg-dialog:style(display: none !important;)
-techdergi.net,autoevolution.com,bianet.org##.swg-disable-scroll:style(overflow: auto !important;)
-techdergi.net,autoevolution.com,bianet.org##swg-popup-background:style(display: none !important;)
 techdergi.net,birsenaltuntas.com##.ad_block_detected:style(overflow: auto !important;)
 techdergi.net,birsenaltuntas.com##.adblockalert:style(display: none !important;)
 techdevguide.withgoogle.com###gtd-cookie-consent
@@ -58523,7 +58531,6 @@ vivo.com.br,nubank.com.br,balcaorural.com.br##body div.j-cookieAlert
 vivoglobal.ph##.elementor-widget-wrap > div.elementor-widget:has(> div.elementor-widget-container > div.uael-wpf-container)
 vivoplay.com.br##.go-cookies-warning
 vivre.*##+js(set-cookie, notification-newsletter-closed, true)
-viz.berlin.de,tonhalle-orchester.ch,ukbonn.de###privacywire-wrapper
 viz.com###modal-newsletter:style(display: none!important;)
 viz.com##.o_overlay:style(display: none!important;)
 viz.com##body > section#newsletter-footer
@@ -65832,6 +65839,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||hellot.net/data/banner/
 ||hellot.net/data/cache/public/banner/
 ||hellven.net/data/apms/imgb/
+||helpbot.asminternational.org^
 ||helpdeskeddy.com//js/contact-widget.js$domain=litres.ru
 ||helpex.vn^$all
 ||helpscout.net^$3p
