@@ -28222,6 +28222,7 @@ icy-veins.com##+js(set-constant, icy_veins_blocked, false)
 icy-veins.com##div[class^="premium_banners"]
 id.io.net##body > div[id^="radix-:"][role="dialog"]:contains(Accept All Cookies)
 id.sber.ru##div[class^="_mobileContent_"] > div[class^="css-"] > div[class^="css-"]:has(> p > a[href="https://www.sberbank.ru/privacy/cookies"])
+id.sber.ru##div[data-testid="CookiesBanner"]
 idaegu.com###wrap_index ~ div[style]
 idahopress.com###tncms-region-article_top_content
 idahopress.com,noicompriamoauto.it##.signup-wrapper
@@ -42113,6 +42114,7 @@ orlandosolarbearshockey.com##.s-navigation-tool-panel-disclaimer
 orlygift.com###exit-intent-guest:style(display:none!important;)
 orlygift.com##.modal-backdrop:style(display:none!important;)
 orlygift.com##.modal-open:style(overflow:visible!important;)
+ormatek.com##.cookie-accepter
 ormoda.com,aquamonkey.pl,creativetools.pl,2ndswing.com,zegarkiblonie.com,watchesofmayfair.com.hk,watchesofmayfair.com.au,watchesofmayfair.com,quiosque.pl,petertyson.*###gdprCookieBar
 ortadogugazetesi.com##.detailside-inner-ad
 ortaya.com##.mobil-kvkk
