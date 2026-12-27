@@ -8839,6 +8839,7 @@ apps.dirittopratico.it#@##cookieinfo
 apps2app.com##+js(adjust-setInterval, /#countdown|show_download_links/, *, 0.001)
 appstorrent.ru##.boosty-block
 appsumo.com##.cc-header-form.text-left
+appteka.store###ai
 apptractor.ru###custom_html-30
 appuals.com##.wp-timed-p
 aprtoapy.com###agppp
@@ -13702,6 +13703,7 @@ capital.fr##.pmcInsert[data-signupservice^="CAP_NEWSLETTERS_ENCART-NL-SITE-CAP_N
 capital.gr##.row__newsletter
 capitaldaily.ca##.in-article-membership-wrap
 capitaldaily.ca##.in-article-newsletter-wrap
+capitalmatch.de##div[style^="position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 2000; max-width: 560px;"]
 capitaloneshopping.com##.extension-modal
 capitalsound.ca##.targetbay_modal
 capitalwesthomes.com###cwh-consent-banner
@@ -15368,7 +15370,6 @@ commerce-connector.com#@#.cookie-notice:not(body):not(html)
 commerzbank.de###uc-banner-modal
 commerzbank.de,billiger-telefonieren.de###uc-central-banner-modal
 commi.kr,arca.live,www.donga.com,m.tenbizt.com,ruliweb.com,tvreport.co.kr,ddengle.com,xportsnews.com,woman.donga.com,thisisgame.com##.ad
-commo.yandex.ru,alice.yandex.ru##div[data-testid="CookieAgreement"]
 commondreams.org##.black_newsletter
 commondreams.org##.block--commondreamsnewslettersubscriptionblock
 commondreams.org##.block:has(> div#subscribeModal)
@@ -49750,6 +49751,7 @@ shop.lenovo.com.cn##.mask-laye-box
 shop.lenovo.com.cn##.sign-in-box
 shop.lenovo.ru###usedesk-messenger
 shop.lenovo.ru##.useCookiesInfo
+shop.lunacy.ru,commo.yandex.ru,alice.yandex.ru##div[data-testid="CookieAgreement"]
 shop.mango.com###newsletterSubscriptionModalLoad
 shop.mango.com##aside[class^="CookiesWrapper_"]
 shop.mango.com##div[class^="CookiesLayout_"]
@@ -63814,6 +63816,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||cdn.complyauto.com/cookiebanner/banner.js
 ||cdn.concert.io/lib/adblock/sbnation.html
 ||cdn.consentmanager.mgr.consensu.org^$3p
+||cdn.consentstack.io/consent-core.js$domain=consentstack.io
 ||cdn.contentsitesrv.com/js/push/$3p
 ||cdn.cookie.pii.ai^$domain=cuddleandkind.com
 ||cdn.cookiecode.nl/dist/latest.js
@@ -64396,6 +64399,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||consent.sypher.eu/cnst/
 ||consent.t-mobile.cz^
 ||consent.trustarc.com^$3p
+||consent.trustarc.com^$domain=trustarc.com
 ||consent.truste.com^$3p
 ||consent.wko.at^
 ||consentbanner.de^$3p
