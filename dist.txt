@@ -13630,7 +13630,7 @@ camscanner.com##.privacy_dialog
 camstrans.ru###right-column > section.right-box
 camwhores.video,camwhores.tv,cambabe.video,cambabe.me##body > div[style^="position: fixed;"][style*="top: 50%; left: 50%;"][style*="z-index:"]:not([class]):not([id])
 camworms.com###over-18-notification
-canadacomputers.com,kinoafisha.ua##.privacy-modal
+canadacomputers.com,kinoafisha.ua,sachsen.de##.privacy-modal
 canadalife.de##.cookie-dialog__background-overlay
 canadianliving.com,arstechnica.com###follow-us
 canadiantire.ca##.nl-email-sticky-banner
@@ -29081,6 +29081,7 @@ inkatrinaskitchen.com##.homepage-subscribe
 inkefalonia.gr###tm-main-bottom > div.row > div.uk-width-1-1:has(> div.uk-panel > h3 > span:contains(ΑΓΓΕΛΙΕΣ))
 inkefalonia.gr##.uk-panel:has(a[href^="https://news.google.com/publications/"])
 inkl.com##main > div.bg-orange-500
+inkonthemap.org##section[aria-labelledby="rd-retry-title"]
 inkorr.com##.common-wrapper > .item-tag--full-mobile
 inkorr.com##.content--main div.sub-tg-wrapper
 inkorr.com##.view-content .views-row:has(.fa-telegram)
@@ -47687,7 +47688,6 @@ saby.ru##.sbis_ru-CookieAgreement
 sachane.com###__next > div > div.fixed.rounded-md
 sachsen-fernsehen.de##.cmms_cookie_consent_manager:style(display: none !important;)
 sachsen-fernsehen.de##body:style(overflow: visible !important;)
-sachsen.de##.datenschutz-wrapper
 sadeceon.com##.notifyjs-corner
 sadhguru.org##.block-email-subscription
 sadistic.pl###ck-accept:style(display: none !important;)
@@ -51605,8 +51605,8 @@ spusu.it##body:style(overflow: auto !important;)
 spusu.it##dialog.modal-overlay:style(display: none !important;)
 spusu.it,spusu.at###acceptCookieOverlay
 sputnik.by##.article__body > div.article__block:has(> div.article__text > strong > a[href="https://t.me/sputnikby"])
-sputnik.by##.article__news-services-subscribe
 sputnik.by##.floor > div.floor__cell:has(> div.floor__cell-size > div.floor__cell-shape > div.cell > a[href="https://t.me/sputnikby"])
+sputnik.by,sputniknews.ru##.article__news-services-subscribe
 sputnik.kz,sputnik.kg##.global-fade
 sputnik.kz,sputnik.kg##.window-push_sng
 sputnik.ru##.b-cover__box > div.b-panel.js-panel[data-sputnik][style]
@@ -67075,6 +67075,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||medifonews.com/data/banner/
 ||medigatenews.com/file/banner/
 ||medipana.com/upload/banner/
+||medium.com^$removeparam=source
 ||medizin.uni-tuebingen.de/theme/*/privacy.js
 ||medonet.pl/sw-push.js
 ||medya.ilan.gov.tr/widgets^$3p
@@ -69171,7 +69172,6 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||static3.car.ru/js_min/d3ccad35a90401b5b5aa1797d99c5a8f_yg_promo.js
 ||statics.123pan.com/share-static/dist/static/*.png
 ||statnews.com/wp-content/compiled/js/stat-modal.js
-||status.medium.com^$removeparam=source
 ||stax.kr^$third-party
 ||std.wpcdn.pl/*/wpjslib-*.js$domain=easygo.pl|nocowanie.pl
 ||stdntl.ru/*/std-order-chat.js
