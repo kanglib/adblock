@@ -2927,7 +2927,7 @@ $script,redirect-rule=noop.js,domain=aternos.org
 /cookiechoices.
 /cookiecompliance/*$script
 /cookiecompliancy.
-/cookieconsent.$domain=qrcodemonkey.net|wedos.com|scssoft.com|umino.io|sklep.ledlumen.pl|megasobota.pl|emunia.pl|proxmox.com|glowing.com|medicalonline.jp|shop.wagnardsoft.com|funmix.pl|mokaunited.com|liki24.ro|cerrahpasa.iuc.edu.tr|fatfish.pl|artamon.cz|markat.com.pl|itpizzalasporto.plateform.app|jagadzet.pl|saphysio.co.za|fragisse.pl|myluxury24.pl|stormcloudfight.pl|sklep.meble-ruchome.pl|meble-ruchome.pl|cyber-shop.pl|ht-dron.pl|akuakcesoria.pl|cutt.ly|dzapk.com|offiziellecharts.de|euroskat.com|rc-team.pl|robimytv.pl
+/cookieconsent.$domain=qrcodemonkey.net|wedos.com|scssoft.com|umino.io|sklep.ledlumen.pl|megasobota.pl|emunia.pl|proxmox.com|glowing.com|medicalonline.jp|shop.wagnardsoft.com|funmix.pl|mokaunited.com|liki24.ro|cerrahpasa.iuc.edu.tr|fatfish.pl|artamon.cz|markat.com.pl|itpizzalasporto.plateform.app|jagadzet.pl|saphysio.co.za|fragisse.pl|myluxury24.pl|stormcloudfight.pl|sklep.meble-ruchome.pl|meble-ruchome.pl|cyber-shop.pl|ht-dron.pl|akuakcesoria.pl|cutt.ly|dzapk.com|offiziellecharts.de|euroskat.com|rc-team.pl|robimytv.pl|seedshirt.de
 /cookieconsent/cookieconsent.umd.js$domain=leclerc.rzeszow.pl|leclercdrive.lublin.pl|leclerckatowice24.pl|leclercjaroslaw.pl|zakupy.bydgoszcz.pl|leclerc-online.pl|leclerc24.net.pl|leclerc.com.pl|zakupy-eleclerc.pl|sassc.com.pl
 /cookieconsent_
 /cookieconsentmanager/modernCookieModal.js$domain=swiatbaterii.pl|batteryempire.de|batteryempire.fr|batteryempire.it|batteryempire.co.uk|batteryempire.es|batteryempire.sk|batteryempire.nl|batteryempire.lt|batteryempire.hu|batteryempire.ro|batteryempire.pt|batteryempire.dk|batteryempire.be|batteryempire.se|batteryempire.fi|batteryempire.gr
@@ -4548,6 +4548,7 @@ $script,redirect-rule=noop.js,domain=aternos.org
 @@||cdn.cookielaw.org/consent/$domain=natgeotv.com
 @@||cdn.cookielaw.org/consent/$domain=nbcolympics.com
 @@||cdn.cookielaw.org/consent/$domain=nypost.com
+@@||cdn.cookielaw.org/consent/$domain=payback.de
 @@||cdn.cookielaw.org/consent/$domain=pons.com
 @@||cdn.cookielaw.org/consent/$domain=rte.ie
 @@||cdn.cookielaw.org/consent/$domain=ryobitools.eu
@@ -6683,8 +6684,8 @@ aad.org##.ad-container
 aadvantageeshopping.com##.mn_adBlockWarning
 aagag.com##+js(trusted-prevent-xhr, pagead2.googlesyndication.com/pagead/js/adsbygoogle.js, join:;;length:8000-10000;;google)
 aagag.com##+js(trusted-prevent-xhr, ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js, join:;;length:8000-10000;;naver.com)
-aagag.com#$#.la { height: 75px !important; width: 75px !important; visibility: hidden !important; }
-aagag.com#@#ins.adsbygoogle[data-ad-slot]
+aagag.com##.ad
+aagag.com##.la
 aagmaal.com##a[href="https://t.me/maalsite"] > img
 aaieba.livedoor.biz##.aaieba-b
 aaieba.livedoor.biz##.left-container
@@ -8941,7 +8942,6 @@ arbeitsagentur.de##bahf-cookie-disclaimer-dpl3 ~ div.modal-backdrop:style(displa
 arbeitsagentur.de##bahf-cookie-disclaimer-dpl3:style(display: none !important;)
 arbeitsagentur.de##body:style(overflow: auto !important; padding-right: 0 !important;)
 arbeitsrecht.org##+js(no-setTimeout-if, #FloaterModal)
-arbital.ru,muzykalnya.ru,artplex.ru,mhcenter.ru,avtodozor-gps.com.ua,tab.digital##.t972
 arbys.com##.ccpa-banner
 arca.live##div#newsRank
 arca.live#?#.topbar-area:has(> .badge:has-text(뉴스))
@@ -9762,6 +9762,7 @@ autoersatzteile.de##.popup--cookies:style(display: none !important;)
 autoersatzteile.de##body:style(overflow: auto !important;)
 autoersatzteile.de##div[class^="overlay"]:style(display: none !important;)
 autoersatzteile.de#@#.cookies-popup:not(#style_important)
+autoevolution.com###gprefsrc
 autoevolution.com###notif_asker_div:style(display: none !important;)
 autoevolution.com##.gprefsrc
 autoevolution.com##.padcol2.mgtop_20
@@ -17835,7 +17836,6 @@ digitaltrends.com##.ioctf3
 digitaltrends.com##div[class^="dtvideos"]
 digitaltrends.com##div[data-shortcode-name="respec-newsletter-signup"]
 digitaltrends.com#@#.ad_container
-digitaltrends.com,mozo.com.au##.b-newsletter-signup
 digitalvidya.com###page-container div[data-da-area="ouibounce_modal"]:style(display: none !important;)
 digitalvidya.com###page-container div[data-da-area="single_modal"]:style(display: none !important;)
 digitalvidya.com###page-container div[data-da-area^="divi-area-"] + div.da-overlay:style(display: none !important;)
@@ -23471,6 +23471,9 @@ gadgetsnow.com###app > div[class]:has(> div span > a[href$="/privacypolicy"])
 gadgetsnow.com###app > div[class]:has(> span:contains(whats Aap))
 gadgetsnow.com##.ntfc_overlay
 gadgetsnow.com##.ntncp-container
+gadgetsnow.indiatimes.com###app > .container > div a[href^="https://timesofindia.indiatimes.com/technology/aiq/start?"]
+gadgetsnow.indiatimes.com###app > div[class]:has(> a[data-clink])
+gadgetsnow.indiatimes.com##a[href="https://gadgetsnow.indiatimes.com/preferences.cms"]
 gadventures.com##.newsletter-slider.visible-desktop
 gaertenderwelt.de##.newsletterWrapper
 gaertner-albrecht.de###gve-cookieconsent-consent-popup
@@ -24485,6 +24488,7 @@ gigsandtours.com,seetickets.com###seeGdprCookieConsent
 gihosoft.com##.page-conent > p:contains(/^Recommend for you:/)
 gihosoft.com##.page-conent > p:contains(/^Recommend for you:/) + div.post-btn
 gijn.org##.donate-btn
+gikit.ru##.metadata-warning
 gillette.*##.dialog-search-popup:style(display: none!important;)
 gillette.*##.emailSubscribe
 gillette.*##.stop-scroll:style(overflow: auto!important;)
@@ -39074,7 +39078,8 @@ napi.hu##.celhirdetes_all
 napi.hu##.cikkajanlo
 napkin.one##.privacy-pop-up-wrapper
 nar.sp.netkeiba.com##.Wrap > div[style].HeadBnrWrap:has(a[href^="https://netkeiba.onelink.me/"])
-nara-speller.co.kr##.pc\:bg-slate-200.dark\:pc\:bg-dark-base
+nara-speller.co.kr##div[data-cptid]
+nara-speller.co.kr##footer
 narabotu.od.ua###jb-cookie-consent
 narcity.com,mtlblog.com###lml-data-consent:style(display: none!important;)
 narcity.com,mtlblog.com###mcanvas:style(filter: none!important;)
@@ -41406,6 +41411,7 @@ ohprint.me##aside[aria-label="공지 배너"]
 ohsheglows.com,naga-ken.info,times.zt.ua,mercomindia.com,speedify.com,letsstudytogether.co,empowerwisconsin.org,legendofkorra.tv##.pum-overlay:style(display: none !important;)
 ohsheglows.com,naga-ken.info,times.zt.ua,mercomindia.com,speedify.com,letsstudytogether.co,empowerwisconsin.org,legendofkorra.tv##html:style(overflow: auto !important;)
 ohtabooks.com##.fadeInUpBig.animated.yakan
+ohtakol.spb.ru,arbital.ru,muzykalnya.ru,artplex.ru,mhcenter.ru,avtodozor-gps.com.ua,tab.digital##.t972
 ohtuleht.ee##.cookies-ribbon
 oi.com.br###cookie-fixed-banner
 oi.com.br##.active-cookie-bar
@@ -43735,6 +43741,7 @@ planet-beruf.de##.koning-cookie-control
 planet-sports.de###newsletterPullUp
 planet.com##.pl-cookies-cta-contain
 planet.fr##.viously-ui-container.viously-sticked-top-left
+planeta.ru##section[class^="cookie-notification-module__cookieNotification"]
 planetakino.ua##.mobile-app-links
 planetanim.fr###cliSettingsPopup
 planetary.org##.bugme
@@ -46986,6 +46993,7 @@ rifme.net###content li.greysmall
 riga.lv#@##cookieConsent
 riga.lv#@#.cookie-wrapper
 rigaku-holdings.com,docs.portainer.io,supermicro.com,rpgbot.net,higherlogic.com,miro.com,perceptyx.com,articulatemarketing.com,npmjs.com,transparent.com###hs-eu-cookie-confirmation
+right.com.cn###enshan-privacy-bar
 rightmove.co.uk##section[id^="GetTheApp_smartbanner"]
 rigla.ru##.cookie-confirmation-notice
 rigla.ru##.popup-metadata-popup__paranja
@@ -58764,7 +58772,7 @@ volkskrant.nl##aside[data-test-id="temptation-OORTJE"]
 volksstimme.de##.fp-register-banner
 volkswagen-classic-parts.de##.dataProtection
 volkswagen-group.com,volkswagen-newsroom.com##.cookie-dialog:style(display: none !important;)
-volkswagen-group.com,volkswagen-newsroom.com##body:style(overflow: auto !important; padding-right: 0 !important;)
+volkswagen-group.com,volkswagen-newsroom.com##html, body:style(overflow: auto !important; padding-right: 0 !important;)
 volkswagen.com.tw,vw.co.id,volkswagen.co.jp,volkswagen-utilitaires.fr,volkswagen-karriere.de,vw.com,vw.com.hk,vw.com.mx,vw.ca,volkswagen.*,vwdostawcze.pl###cookiemgmt
 volkswagen.de##+js(set-cookie, VWD6_ENSIGHTEN_PRIVACY_Analytics, 0)
 volkswagen.de##+js(set-cookie, VWD6_ENSIGHTEN_PRIVACY_MODAL_LOADED, 1)
@@ -60608,6 +60616,7 @@ wwdjapan.com###mailsubscriber-registration
 wwdjapan.com###wwdj-cookie-accept__area
 wwdjapan.com###wwdj-registration-2
 wwdjapan.com##.wwdj-mail-magazine
+wweek.com,digitaltrends.com,mozo.com.au##.b-newsletter-signup
 wwf.it##.bluelabs-gdpr__bar
 wwf.or.jp##div[id^="popup"]:has(> .popup.supportArea)
 wwfmarket.com##.cookies-bar-layout
@@ -64548,6 +64557,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||copyrightcontent.org/unblocker/
 ||corearoadbike.com/*banner/
 ||coredump.biz^$all
+||corgea.com/_astro/consent-manager.
 ||cornelsen.de/*/consent-manager/cornelsen-consent-manager.js
 ||coronaboard.kr/images/square-banner
 ||coronaita.com/static/media/*_banner
@@ -65517,7 +65527,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||funding.webmoney.ru/widgets/$domain=ovgorskiy.ru|demek.ru|скачатьофис.рф
 ||fundingchoicesmessages.google.com^$domain=damoang.net|maplescouter.com|vivatv.cc|svrforum.com|singingdalong.blogspot.com|goodgag.net|bera.world|sellas.ink|hunigo.com|iteastory.com|snskeyboard.com|rdsong.com|mongri.net|meeco.kr|poketory.com|youthassembly.kr|kr.jugomobile.com|1412.live|pyrasis.com|oceansabyss.com|yongtj.com|dora-guide.com|tailstar.net|creativestudio.kr|gamejay.net|mksports.co.kr|sisamagazine.co.kr|dreamrail.co.kr|tistory.com|gukjenews.com|issuelink.co.kr|webtool.cusis.net|koreaminecraft.net
 ||fundingchoicesmessages.google.com^$domain=taishin-miyamoto.com|telecomtalk.info|op.gg|kompas.com|ldplayer.net
-||fundingchoicesmessages.google.com^$domain=thelab.gr|mobirank.pl|hotdeals.com|coderoad.ru|hardwaresfera.com|namba.keizai.biz|antik-war.lv|ipabox.net|nzherald.co.nz|nmac.to|smart-flash.jp|obserwatorgospodarczy.pl|schmidtisblog.de|androidfilehost.com|what-it.pl|showtv.com.tr|picmix.com|aeiou.pt|expansion.com|pik.poznan.pl|piklodz.pl|pik.warszawa.pl|pik.krakow.pl|pik.katowice.pl|pikgdansk.pl|piktorun.pl|pik.wroclaw.pl|piklublin.pl|techsvet.cz|crystal-launcher.pl|wpteq.org|guideoftheworld.com|gadgetversus.com|rtings.com|techzim.co.zw|tabiris.com|worksheetkids.com|temporary-phone-number.com|diena.lt|tvguru.cz|h-donghua.xyz|prospektangebote.de|funkykit.com|bielskiedrogi.pl|boardingarea.com|tychy.info|odigostoupoliti.eu|murciatoday.com|bestmvno.com|in.gr|audiocircuit.dk|wikiru.jp|trilltrill.jp|amanchourasia.in|0gichul.com|pokeflix.tv|megawypas.com|respublika.lt|smsnator.online|motoryzacyjnyblog.pl|ad4msan.com|tvmaze.com|muzotakt.pl|depesza.fm|styl.fm|edumail.su|423down.com|forex-nawigator.biz|dosgames.com|9to5toys.com|winteach.de|robtex.com|speedof.me|ntelemicro.com|xeud.it|waw4free.pl|gizchina.it|sikayetvar.com|hidencloud.com|forum-audi.com|aszdziennik.pl|dadhero.pl|innpoland.pl|mamadu.pl|9-gld.net|klubzwierzaki.pl|wybierz.tv|codicefiscaleonline.com|pearos.xyz|nintendonews.pl|infotbal.cz|tanielotykroluzloty.pl|niezalezna.pl|catalogueoffers.co.uk|promotions.ae|offertevolantini.it|ajanlatok.hu|reklambladerbjudanden.se|adspecials.us|ofertelecatalog.ro|folhetospromocionais.com|catalogosofertas.com.pe|kundeavisogtilbud.no|catalogosofertas.com.mx|catalogosofertas.com.co|flyerdeals.ca|folderz.nl|folletosofertas.es|promocatalogues.fr|catalogosofertas.com.ec|tilbudsaviseronline.dk|catalogosofertas.cl|catalogosofertas.com.br|promotiez.be|flugblattangebote.at|catalogueoffers.com.au|catalogosofertas.com.ar|cataloguespecials.co.za|invezz.com|mgsm.pl|wiemy.to|oswiecimonline.pl|pasqualepillitteri.it|telegram.hr|gostynin24.pl|freizeitmonster.de|roland-gazeta.pl|czecho.pl|tempmailg.com|infobel.com|natemat.pl|przegladsportowy.onet.pl|ewybory.eu|alipaczka.pl|icrewplay.com|uhdpaper.com|dennikn.sk|ppc.land|gsmservice.pl|retrovault.ch|poligrafo.iol.pt|stuki-druki.com|peepstune.com|crackrelease.com|html-color.codes|gry.news
+||fundingchoicesmessages.google.com^$domain=thelab.gr|mobirank.pl|hotdeals.com|coderoad.ru|hardwaresfera.com|namba.keizai.biz|antik-war.lv|ipabox.net|nzherald.co.nz|nmac.to|smart-flash.jp|obserwatorgospodarczy.pl|schmidtisblog.de|androidfilehost.com|what-it.pl|showtv.com.tr|picmix.com|aeiou.pt|expansion.com|pik.poznan.pl|piklodz.pl|pik.warszawa.pl|pik.krakow.pl|pik.katowice.pl|pikgdansk.pl|piktorun.pl|pik.wroclaw.pl|piklublin.pl|techsvet.cz|crystal-launcher.pl|wpteq.org|guideoftheworld.com|gadgetversus.com|rtings.com|techzim.co.zw|tabiris.com|worksheetkids.com|temporary-phone-number.com|diena.lt|tvguru.cz|h-donghua.xyz|prospektangebote.de|funkykit.com|bielskiedrogi.pl|boardingarea.com|tychy.info|odigostoupoliti.eu|murciatoday.com|bestmvno.com|in.gr|audiocircuit.dk|wikiru.jp|trilltrill.jp|amanchourasia.in|0gichul.com|pokeflix.tv|megawypas.com|respublika.lt|smsnator.online|motoryzacyjnyblog.pl|ad4msan.com|tvmaze.com|muzotakt.pl|depesza.fm|styl.fm|edumail.su|423down.com|forex-nawigator.biz|dosgames.com|9to5toys.com|winteach.de|robtex.com|speedof.me|ntelemicro.com|xeud.it|waw4free.pl|gizchina.it|sikayetvar.com|hidencloud.com|forum-audi.com|aszdziennik.pl|dadhero.pl|innpoland.pl|mamadu.pl|9-gld.net|klubzwierzaki.pl|wybierz.tv|codicefiscaleonline.com|pearos.xyz|nintendonews.pl|infotbal.cz|tanielotykroluzloty.pl|niezalezna.pl|catalogueoffers.co.uk|promotions.ae|offertevolantini.it|ajanlatok.hu|reklambladerbjudanden.se|adspecials.us|ofertelecatalog.ro|folhetospromocionais.com|catalogosofertas.com.pe|kundeavisogtilbud.no|catalogosofertas.com.mx|catalogosofertas.com.co|flyerdeals.ca|folderz.nl|folletosofertas.es|promocatalogues.fr|catalogosofertas.com.ec|tilbudsaviseronline.dk|catalogosofertas.cl|catalogosofertas.com.br|promotiez.be|flugblattangebote.at|catalogueoffers.com.au|catalogosofertas.com.ar|cataloguespecials.co.za|invezz.com|mgsm.pl|wiemy.to|oswiecimonline.pl|pasqualepillitteri.it|telegram.hr|gostynin24.pl|freizeitmonster.de|roland-gazeta.pl|czecho.pl|tempmailg.com|infobel.com|natemat.pl|przegladsportowy.onet.pl|ewybory.eu|alipaczka.pl|icrewplay.com|uhdpaper.com|dennikn.sk|ppc.land|gsmservice.pl|retrovault.ch|poligrafo.iol.pt|stuki-druki.com|peepstune.com|crackrelease.com|html-color.codes|gry.news|4kwallpapers.com
 ||fundingchoicesmessages.google.com^$domain=tv25.co
 ||funnyandhumorous.com/*/newsletter.png
 ||fusacq.com/javascript/*/jquery.fancybox-*.js
@@ -67617,6 +67627,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||number.bunshun.jp^$removeparam=rf
 ||nuomiphp.com^$all
 ||nursenews.co.kr/popup/
+||nva.aagag.com^
 ||nvapi.feeldmc.com^
 ||nvidia.com^$removeparam=jso
 ||nxtstage.net^$all
@@ -69525,6 +69536,8 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||temu.com^$removeparam=sku_id
 ||temu.com^$removeparam=spec_gallery_id
 ||temu.com^$removeparam=top_gallery_url
+||tenbizt.com/w3v
+||tenbizt.com/wp-content/mu-plugins/pvc-fast/count.php
 ||teneriffa-news.com/popup.js
 ||tenki.jp/images/icon/radar/radar48h-banner-
 ||tenor.com/*/search-entrypoint-optimized.gif
