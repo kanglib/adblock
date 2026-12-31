@@ -20842,8 +20842,6 @@ evilangel.com##.Cms_PromoBanner
 evilmartians.com##article[class^="EmailNewsletterForm-"]
 evilmartians.com##form[class^="SubscribeForm-"]
 evima.gr##.read-all > p:has(> a[href^="https://news.google.com/publications/"])
-evium.de,u-bordeaux.fr,flyingblue.fr,ppk.pzu.pl##.cdk-overlay-container:style(display: none !important;)
-evium.de,u-bordeaux.fr,flyingblue.fr,ppk.pzu.pl##html:style(overflow: auto !important; position: static !important;)
 evlis-needle.de,aiseesoft.de##.footer--newsletter
 evo.co.uk,alphr.com,autoexpress.co.uk,carbuyer.co.uk,denofgeek.com,expertreviews.co.uk,itpro.co.uk,theweek.co.uk###__ic-notice
 evocsports.com##.cookie-permission-overlay
@@ -26728,6 +26726,8 @@ hartsofstur.com###NostoOverlay
 hartsofstur.com###simpledialog-overlay
 hartvannederland.nl##div[class]:not([id]):has(> div + form > input[type="email"])
 hartvannederland.nl#@##onetrust-consent-sdk
+harvardhealth.org##div[x-data="alpine_popups()"]:style(display: none !important;)
+harvardhealth.org##html, body.overflow-hidden:style(overflow: auto !important;)
 harvestcorporation.jp##div[id^="mattrz-cx-campaign-element-campaign-"]
 hasepost.de##.hasepost-google-bevorzugt
 hasepost.de##.hepo-wa-link
@@ -27415,7 +27415,6 @@ hoechsmann.com###fancybox-container-cookiewall
 hoeffner.de###cookieAcceptation
 hoerzu.de##.hz-android-banner
 hoerzu.de##.hz-ios-banner
-hof-eickhoff.de,mammut-dental.de,regenauer.press,emakin.com,blankensee.de,itw-swiss.ch,limakhotels.com,taliun.com,globaltvapp.net,ntgreekguy.com,ikbalthermal.com,sitemodify.com,wmespeakers.com###d-notification-bar
 hofats.com##.mag-newsletter-overlay-box-modal
 hofats.com,migros-shop.de##body:style(overflow: auto !important; padding-right: 0 !important;)
 hofats.com,migros-shop.de##div[data-modal="cookieOpenModal"]:style(display: none !important;)
@@ -28259,7 +28258,6 @@ id.sber.ru##div[class^="_mobileContent_"] > div[class^="css-"] > div[class^="css
 id.sber.ru##div[data-testid="CookiesBanner"]
 idaegu.com###wrap_index ~ div[style]
 idahopress.com###tncms-region-article_top_content
-idahopress.com,noicompriamoauto.it##.signup-wrapper
 idahopress.com,wataugademocrat.com##.promo-designer-modal
 idaprikol.ru###App > div._0sJI
 idaprikol.ru###App > div:has(> div:empty + div a[href^="https://idp.onelink.me/"])
@@ -30828,6 +30826,8 @@ justwatch.com##.mrr-banner
 justwatch.com##.removal-container
 justwatch.com##.title-sidebar__jump-links
 justwatch.com##body[style*="overflow"]:style(overflow: auto !important; position: static !important;)
+jut-su.net##.appwin
+jut-su.net##.prembn
 jutarnji.hr,forward.com###piano_wrapper
 juwel-aquarium.de,keramundo-onlineshop.de##.cookienote
 juzaphoto.com##.s_main_div_flex > div.s_bluebox:contains(cookies)
@@ -36136,6 +36136,7 @@ matchtv.ru##div[id^="webcaster_player"] > a[href^="https://matchtv.ru/subscripti
 matcopy.hu##.cookie-consent-banner:remove()
 matcopy.hu#@##cookie-consent-banner
 matcopy.hu#@#.cookie-consent-banner
+matele.be##.matele-google-source
 material.io##mio-cookie-notice
 materialmaker.org###cookiesCompliance
 materials4me.com##.newsletter--container
@@ -36190,6 +36191,7 @@ matrixetf.finance##.bottom_Policy
 matsukiyococokara-online.com##.sg_footerfixed
 mattermost.com##.module-gdpr-acceptance
 matterport.com##div[class^="CookieModal_CookieModal"]
+mattisgym.de,paulpadel.com##.con-kit-component-cookie-banner__backdrop
 mattressfirm.com##.modal-email-subscription + div.msc-modal__backdrop:style(display: none !important;)
 mattressfirm.com##.modal-email-subscription:style(display: none !important;)
 mattressfirm.com##body:style(position: unset !important;)
@@ -42887,7 +42889,6 @@ paulaschoice.com##div[class^="Modal__Wrapper-"]:has(div[class^="SignUpModal__"])
 paulgreen-shop.de##.footer_mitte
 paulgreen-shop.de,schuhe-lueke.de,geox-shop.de###P_Consent_Manager
 paulig.ru###cookies-disclaimer-block
-paulpadel.com##.con-kit-component-cookie-banner__backdrop
 paulserban.eu,bashinform.ru,buffalowildwings.com##[class^="cookieBanner_"]
 pauta.cl###suscripcion
 pauta.cl##.sticky-relacionados
@@ -43063,6 +43064,7 @@ pcwelt.de##a[href^="http://newsletter.pcwelt.de"]
 pcworld.com##.howto-video
 pcworld.es##.videoContainer.standalone--infeed > .outer-wrapper
 pcz.pl,pwr.edu.pl###info_c_box
+pdbrehm.de,hof-eickhoff.de,mammut-dental.de,regenauer.press,emakin.com,blankensee.de,itw-swiss.ch,limakhotels.com,taliun.com,globaltvapp.net,ntgreekguy.com,ikbalthermal.com,sitemodify.com,wmespeakers.com###d-notification-bar
 pddmaster.ru##div[id^="obzor"]
 pdf-xchange.com##.cookie-fixed-hint
 pdf-xchange.eu###someone-purchased
@@ -45953,6 +45955,7 @@ rakuten-sec.co.jp###mkdiv_header_pitari
 rakuten-sec.co.jp###sbnr:style(margin-top: 0 !important;)
 rakuten-sec.co.jp###smartbanner:style(display: none !important;)
 rakuten-sec.co.jp##a[data-ratid="header-long-banner_ads_mobile"]
+rakuten.co.jp###chat_widget
 rakuten.co.jp###mno-header
 rakuten.co.jp###rexSurveyRoot
 rakuten.co.jp##[irc="SdmLogin"]
@@ -60195,6 +60198,7 @@ wireless-bolt.hu###cookieusing
 wiretech.cz##.mainPrivacyModal
 wirexapp.com##wx-cookie-policy-notification
 wirkaufendeinauto.de###cookie-text-banner
+wirkaufendeinauto.de,idahopress.com,noicompriamoauto.it##.signup-wrapper
 wirkaufendeinentesla.com#@##cliSettingsPopup
 wirkaufendeinentesla.com#@##cookie-law-info-bar
 wirkaufendeinentesla.com#@#.cli-popupbar-overlay
@@ -61030,6 +61034,8 @@ xmtrading.com##.cookie-modal:style(display: none !important;)
 xmtrading.com##.main-photo
 xmtrading.com##body:style(overflow: visible !important;)
 xmtrading.com#@##cookieModal
+xmtrading.com,evium.de,u-bordeaux.fr,flyingblue.fr,ppk.pzu.pl##.cdk-overlay-container:style(display: none !important;)
+xmtrading.com,evium.de,u-bordeaux.fr,flyingblue.fr,ppk.pzu.pl##html:style(overflow: auto !important; position: static !important;)
 xn----7sba7aachdbqfnhtigrl.xn--j1amh##div[id^="pum-"][data-popmake*="nastrojka-mikrotik"]:style(display: none!important;)
 xn----7sba7aachdbqfnhtigrl.xn--j1amh##html:style(overflow: visible!important;)
 xn----9sbmbgknu2ce4eva.xn--j1amh##.footer_cookie_alert
@@ -68354,6 +68360,7 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||rakuten-static.com/1/grp/banner/js/create.js
 ||rakuten.co.jp/com/advance/ichiba/rc-gp-sp_banner_scv/sp/condition.js
 ||rakuten.co.jp/sitemap/img/banner/
+||rakuten.co.jp^$removeparam=rtg
 ||rakuten.co.jp^$removeparam=sc2id
 ||rakuten.co.jp^*&trflg=$removeparam=trflg
 ||rameder.de/?cl=CookieManager
