@@ -29304,6 +29304,10 @@ intelligenceonline.com##.messages
 intelligenceonline.com##.modal-backdrop:style(display: none !important;)
 intelligenceonline.com##.modal-cookie-consent:style(display: none !important;)
 intelligenceonline.com##body.modal-open:style(overflow: auto !important;)
+intellinews.com###inn-consent:style(display: none !important;)
+intellinews.com##.inas-fab
+intellinews.com##.inn-consent-open:style(overflow: auto !important;)
+intellinews.com##.news-newsletter-widget-without-border
 intellipaat.com##.footer-sticky-cta-ds
 intellipaat.com##.recmnd-cours
 intellipaat.com##.sticky-whatsapp-wrapper
