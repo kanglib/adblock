@@ -35469,7 +35469,7 @@ maharashtratimes.com##.news-app
 mahitiplus.com,recruitmentaim.in##+js(adjust-setInterval, timer, *, 0.001)
 mahjong.co.uk##.adBlocked
 mahjong.co.uk##div[data-type="yad"]:style(visibility: hidden !important;)
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz,mahsunsports67.xyz##.floating-telegram
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz,mahsunsports68.xyz##.floating-telegram
 maidenhead-advertiser.co.uk###popuptest
 maidenhead-advertiser.co.uk,neoseeker.com##+js(no-setTimeout-if, .offsetHeight === 0)
 mail.com##+js(set-cookie, euconsent-bypass, 1)
