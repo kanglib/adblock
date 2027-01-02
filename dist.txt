@@ -11733,6 +11733,7 @@ bittorrent.com##.prodnews-container div[class^="col-"] > div.row:has(> div[class
 bittorrent.com,utorrent.com##.consent-banner-container
 bitwarden.com###featured-highlight ~ div.flex:has(> div.mb-4 > div.contents > div.hubspot-form > div.hubspot-form-container > form[action^="https://forms.hsforms.com/submissions/v3/public/submit/formsnext/multipart/"])
 bitwarden.com##.bw-newsletter
+bitwarden.com##[aria-label="Ask AI (Ctrl + I)"]
 bitwarden.com##p:has(> a[href="/help/releasenotes/#release-announcements"])
 biz-journal.jp##.sns_apuri > a.lozad
 biz-journal.jp##.sns_apuri > a[href="http://www.cyzo.com/i/cyzoapp/"]
@@ -14240,6 +14241,7 @@ charlietemple.com##body:style(overflow: auto!important; position: static!importa
 charlott.fr###promote-panel
 charlotteobserver.com##.option-banners
 charlotteobserver.com##body > .modal-banner[style^="color:"]
+charlotteobserver.com,fresnobee.com,heraldsun.com,kansascity.com,newsobserver.com,thenewstribune.com##.ai-summary-wrapper
 charter97.org###donate-article
 charter97.org##.article-subscription
 chartvps.com,starbucks.co.th##.mpp-container
@@ -23154,7 +23156,6 @@ freshline.gr##body.fancybox-active:style(overflow: visible!important; margin-rig
 freshnrebel.com##.content-main + div:not([class])
 freshnrebel.com##.cookie-permission-footer
 freshplaza.de##.grey_background
-fresnobee.com##.ai-summary-wrapper
 fresnobee.com,kansascity.com###story-cta-widget
 fressay.co.jp##.topic-text > p > a[href="https://www.fressay.co.jp/app_lp/"]
 fressay.co.jp##a[href="http://fressay.co.jp/card/index.html"]
@@ -34772,6 +34773,7 @@ m.humoruniv.com###pnut_ad_bottom
 m.humoruniv.com###read > div[id]:has(> p[class=""]:first-child + div[id*="_div"])
 m.humoruniv.com###read > div[style*="z-index"]:not([class],[id],[style="clear:both;"])
 m.humoruniv.com##+js(acis, $.prototype.html, /\/images\/[A-z0-9-_]+\.?(jpg|gif)/)
+m.humoruniv.com##+js(acis, MutationObserver, setup_adsense_fallback)
 m.humoruniv.com##+js(aost, $.prototype.html, _boom)
 m.humoruniv.com##+js(nostif, height && 1 <= height && height <= 20)
 m.humoruniv.com##+js(rmnt, script, /run[\s\S]*?data[\s\S]*?OnClick[\s\S]*?ad\d_/)
@@ -66057,6 +66059,9 @@ zzzz.lol#?#.widget-side .widget-title:has(+ div a[href^="/bbs/link.php?bo_table=
 ||humblebundle.com^$removeparam=mcID
 ||humblebundle.com^$removeparam=partner
 ||humorpick.com/data/banner/
+||humoruniv.com/board/boardexp/ad_count.html
+||humoruniv.com/board/boardexp/goods.html
+||humoruniv.com/board/boardexp/place_ajax.html
 ||hungryapp.co.kr/banner/banner_*.php
 ||husl.ru^$all
 ||hwbattle.com/img/partner/
